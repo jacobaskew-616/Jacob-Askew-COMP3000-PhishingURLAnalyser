@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Website development
+node_modules/
+.expo/
+dist/
+web-build/
+
+# Local settings and service keys
+.env
+.env.*
+!.env.example
+
+# Downloaded datasets and generated experiment files
+/data/raw/
+/data/processed/
+/data/experiments/
+
+# Temporary working files and generated archives
+/work/
+/outputs/**/*.zip
+
+# Operating system files
+.DS_Store
+Thumbs.db
